@@ -12,6 +12,12 @@
 
 [av 1](2026.2/CIMATEC/Represetacao_digital_da_construcao/av1_edital_rdc.md)
 
+
+[av 2](2026.2/CIMATEC/Represetacao_digital_da_construcao/av2_edital_rdc.md)
+
+
+[av 3](2026.2/CIMATEC/Represetacao_digital_da_construcao/av3_edital_rdc.md)
+
 ### UFBA
 
 #### Introdução à topografia
