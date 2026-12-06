@@ -20,8 +20,8 @@ CURSO DE ARQUITETURA E URBANISMO
 <br><br><br><br><br><br>
 
 <div>
-    <span style="float: left;">Docente: Prof: Msc. Fernando Ferraz Ribeiro</span>
-    <span style="float: right;">Semestre: 2024.2</span>
+    <span style="float: left;">Docente: Prof: Dr. Fernando Ferraz Ribeiro</span>
+    <span style="float: right;">Semestre: 2026.2</span>
 </div>
 
 <br>
@@ -64,16 +64,22 @@ Itens da entrega
    
 <br>
 
-1. O jogo de plantas deve conter no mínimo:
+1. A modelagem deve complementar o  modelo da AV2 acrescentando:
+   1. Cobertura com calhas;
+   2. Volume do reservatório com lajes
+   3. separação das lajes em estrutura e acabamentos, apresentando acabamentos para as áreas molhadas e secas;
+   4. Ambientes.
+
+2. O jogo de plantas deve conter no mínimo:
 <br>
 
-    - Planta Baixa dos 2 pavimentos;
+    - Plantas Baixas dos 2 pavimentos;
 
-    - 1 corte passando pela escada;
+    - 2 corte, ao menos um passando pela escada;
 
-    - uma fachada;
+    - 4 fachadas;
 
-    - uma planta de cobertura mostrando também os limites do lote.
+    - uma planta de cobertura.
    
 <br>
 
